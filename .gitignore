@@ -8,6 +8,7 @@ dist/
 dist-ssr/
 *.local
 build/
+.tmp/
 
 # Demo App
 demo-app/
@@ -32,7 +33,6 @@ lerna-debug.log*
 
 # OS
 Thumbs.db
-.DS_Store
 
 # Environment
 .env

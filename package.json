@@ -1,6 +1,6 @@
 {
   "name": "fetchlane",
-  "version": "1.0.0",
+  "version": "0.0.1",
   "description": "Lightweight React data-fetching utility with caching, retry, and deduplication.",
   "main": "dist/fetchlane.umd.js",
   "module": "dist/fetchlane.es.js",
@@ -12,7 +12,9 @@
     "LICENSE"
   ],
   "scripts": {
-    "build": "vite build"
+    "dev": "vite",
+    "build": "vite build",
+    "prepublishOnly": "npm run build"
   },
   "keywords": [
     "react",
@@ -30,7 +32,7 @@
   "homepage": "https://github.com/DevCodeSpace/fetchlane#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/DevCodeSpace/fetchlane.git"
+    "url": "git+https://github.com/DevCodeSpace/fetchlane.git"
   },
   "bugs": {
     "url": "https://github.com/DevCodeSpace/fetchlane/issues"
