@@ -23,7 +23,6 @@ pnpm-debug.log*
 lerna-debug.log*
 
 # IDE
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -35,10 +34,9 @@ lerna-debug.log*
 Thumbs.db
 
 # Environment
-.env
-.env.local
 .env.*.local
 
 # Testing
 coverage/
 .nyc_output/
+config.bat
